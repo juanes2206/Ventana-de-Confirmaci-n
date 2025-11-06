@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melodías Anime - Descarga Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">⬇️</div>
+                <h1>Descarga de Melodías</h1>
+            </div>
+            <div class="header-stats">
+                <div class="stat">
+                    <span class="stat-number" id="downloadsCount">1,247</span>
+                    <span class="stat-label">Descargas</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="qualityBadge">HD</span>
+                    <span class="stat-label">Calidad</span>
+                </div>
+            </div>
+        </div>
+        <p class="subtitle">Descarga tus melodías favoritas en la mejor calidad disponible</p>
+    </header>
+
+    <main class="container">
+        <div class="download-interface">
+            <!-- Panel de confirmación principal -->
+            <div class="confirmation-panel" id="confirmationPanel">
+                <div class="panel-header">
+                    <div class="header-icon">🎼</div>
+                    <h2 class="panel-title">Confirmar Descarga</h2>
+                    <div class="priority-badge">⭐ Prioritaria</div>
+                </div>
+
+                <div class="melody-preview">
+                    <div class="preview-visual">
+                        <div class="vinyl-disc">
+                            <div class="vinyl-center"></div>
+                        </div>
+                        <div class="sound-waves">
+                            <div class="wave"></div>
+                            <div class="wave"></div>
+                            <div class="wave"></div>
+                        </div>
+                    </div>
+                    <div class="preview-info">
+                        <h3 class="melody-title" id="melodyTitle">Guren no Yumiya</h3>
+                        <p class="melody-subtitle" id="melodySubtitle">Attack on Titan • Opening</p>
+                        <div class="rating">
+                            <div class="stars">
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                                <span class="star">⭐</span>
+                            </div>
+                            <span class="rating-text">4.9/5 (2.4K votos)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="download-details">
+                    <h4 class="details-title">📋 Detalles de la Descarga</h4>
+                    <div class="details-grid">
+                        <div class="detail-card">
+                            <div class="detail-icon">🎵</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Nombre</span>
+                                <span class="detail-value" id="detailName">Guren no Yumiya</span>
+                            </div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon">📺</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Anime</span>
+                                <span class="detail-value" id="detailAnime">Attack on Titan</span>
+                            </div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon">🎤</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Artista</span>
+                                <span class="detail-value" id="detailArtist">Linked Horizon</span>
+                            </div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon">⏱️</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Duración</span>
+                                <span class="detail-value" id="detailDuration">1:30 min</span>
+                            </div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon">💾</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Tamaño</span>
+                                <span class="detail-value" id="detailSize">3.5 MB</span>
+                            </div>
+                        </div>
+                        <div class="detail-card">
+                            <div class="detail-icon">🎛️</div>
+                            <div class="detail-info">
+                                <span class="detail-label">Calidad</span>
+                                <span class="detail-value" id="detailQuality">320 kbps • HD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="download-options">
+                    <h4 class="options-title">⚙️ Opciones de Descarga</h4>
+                    <div class="options-grid">
+                        <label class="option-item">
+                            <input type="checkbox" id="includeLyrics" checked>
+                            <span class="checkmark"></span>
+                            <span class="option-text">Incluir letra sincronizada</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" id="highQuality" checked>
+                            <span class="checkmark"></span>
+                            <span class="option-text">Calidad máxima (HD)</span>
+                        </label>
+                        <label class="option-item">
+                            <input type="checkbox" id="createPlaylist">
+                            <span class="checkmark"></span>
+                            <span class="option-text">Agregar a lista de reproducción</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-secondary" id="backBtn">
+                        <span class="btn-icon">↩️</span>
+                        <span class="btn-text">Volver al Catálogo</span>
+                    </button>
+                    <button class="btn btn-primary" id="downloadBtn">
+                        <span class="btn-icon">⬇️</span>
+                        <span class="btn-text">Descargar Ahora</span>
+                        <span class="btn-badge">3.5 MB</span>
+                    </button>
+                </div>
+
+                <div class="security-notice">
+                    <div class="security-icon">🛡️</div>
+                    <p>Tu descarga es 100% segura • Sin virus garantizado • Calidad premium</p>
+                </div>
+            </div>
+
+            <!-- Panel de progreso de descarga -->
+            <div class="progress-panel" id="progressPanel" style="display: none;">
+                <div class="panel-header">
+                    <div class="header-icon">⏬</div>
+                    <h2 class="panel-title">Descargando...</h2>
+                    <div class="progress-badge" id="progressPercent">0%</div>
+                </div>
+
+                <div class="progress-visual">
+                    <div class="progress-track">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span class="progress-text" id="progressText">Preparando descarga...</span>
+                        <span class="progress-speed" id="progressSpeed">-</span>
+                    </div>
+                </div>
+
+                <div class="download-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Velocidad</span>
+                        <span class="stat-value" id="speedValue">0 MB/s</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Tiempo restante</span>
+                        <span class="stat-value" id="timeRemaining">--</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Descargado</span>
+                        <span class="stat-value" id="downloadedSize">0 MB</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-cancel" id="cancelBtn">
+                        <span class="btn-icon">⏹️</span>
+                        <span class="btn-text">Cancelar</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Panel de descarga completada -->
+            <div class="complete-panel" id="completePanel" style="display: none;">
+                <div class="panel-header">
+                    <div class="header-icon">🎉</div>
+                    <h2 class="panel-title">¡Descarga Completada!</h2>
+                    <div class="success-badge">✅ Éxito</div>
+                </div>
+
+                <div class="success-animation">
+                    <div class="checkmark">✓</div>
+                    <div class="confetti">
+                        <div class="confetti-piece"></div>
+                        <div class="confetti-piece"></div>
+                        <div class="confetti-piece"></div>
+                        <div class="confetti-piece"></div>
+                        <div class="confetti-piece"></div>
+                    </div>
+                </div>
+
+                <div class="success-message">
+                    <h3>¡Listo! Tu melodía ha sido descargada</h3>
+                    <p id="successDetails">"Guren no Yumiya" se ha guardado en tu dispositivo en la mejor calidad disponible.</p>
+                </div>
+
+                <div class="file-info">
+                    <div class="file-card">
+                        <div class="file-icon">🎵</div>
+                        <div class="file-details">
+                            <span class="file-name" id="fileName">Guren no Yumiya.mp3</span>
+                            <span class="file-size" id="fileSize">3.5 MB • 320 kbps</span>
+                        </div>
+                        <div class="file-status">✅ Completado</div>
+                    </div>
+                </div>
+
+                <div class="next-actions">
+                    <h4>¿Qué te gustaría hacer ahora?</h4>
+                    <div class="action-grid">
+                        <button class="action-card" id="playNowBtn">
+                            <span class="action-icon">▶️</span>
+                            <span class="action-text">Reproducir Ahora</span>
+                        </button>
+                        <button class="action-card" id="downloadAnotherBtn">
+                            <span class="action-icon">⬇️</span>
+                            <span class="action-text">Descargar Otra</span>
+                        </button>
+                        <button class="action-card" id="viewPlaylistBtn">
+                            <span class="action-icon">📋</span>
+                            <span class="action-text">Ver Playlist</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="finishBtn">
+                        <span class="btn-icon">🏠</span>
+                        <span class="btn-text">Volver al Inicio</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección de recomendaciones -->
+        <section class="recommendations-section">
+            <h3 class="section-title">🎯 También te podría gustar</h3>
+            <div class="recommendations-grid">
+                <div class="recommendation-card">
+                    <div class="rec-icon">🔥</div>
+                    <h4>Unravel</h4>
+                    <p>Tokyo Ghoul • Opening</p>
+                    <button class="rec-download-btn" data-melody="unravel">Descargar</button>
+                </div>
+                <div class="recommendation-card">
+                    <div class="rec-icon">⭐</div>
+                    <h4>Silhouette</h4>
+                    <p>Naruto Shippuden • Opening</p>
+                    <button class="rec-download-btn" data-melody="silhouette">Descargar</button>
+                </div>
+                <div class="recommendation-card">
+                    <div class="rec-icon">🎭</div>
+                    <h4>The Hero</h4>
+                    <p>One Punch Man • Opening</p>
+                    <button class="rec-download-btn" data-melody="thehero">Descargar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 Melodías Anime - Descargas Premium</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Términos de servicio</a>
+                <a href="#" class="footer-link">Política de privacidad</a>
+                <a href="#" class="footer-link">Soporte técnico</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
